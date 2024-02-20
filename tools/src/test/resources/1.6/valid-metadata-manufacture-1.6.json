@@ -6,7 +6,7 @@
   "metadata": {
     "manufacture": {
       "bom-ref": "manufacturer-1",
-      "name": "Acme, Inc.",
+      "name": "Acme, Inc. // deprecated",
       "url": [
         "https://example.com"
       ],
