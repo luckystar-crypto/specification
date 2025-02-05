@@ -1,4 +1,5 @@
 {
+  "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
   "serialNumber": "urn:uuid:3e671687-395b-41f5-a30f-a58921a69b79",
@@ -9,7 +10,8 @@
       "name": "InvalidVersions",
       "description": "may have `version` or `versionRange`, not both. This one does - it is invalid",
       "version": "9.0.14",
-      "versionRange": ">=9.0.0|<10.0.0"
+      "versionRange": ">=9.0.0|<10.0.0",
+      "isExtraneous": true
     }
   ]
 }
